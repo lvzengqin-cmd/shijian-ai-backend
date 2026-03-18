@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: shijian-ai-backend
+    runtime: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGODB_URI
+        value: mongodb+srv://admin:password@cluster0.mongodb.net/shijian_ai?retryWrites=true&w=majority
+      - key: JWT_SECRET
+        value: shijian_ai_secret_key_2024
