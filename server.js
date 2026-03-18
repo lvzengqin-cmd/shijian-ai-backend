@@ -21,7 +21,7 @@ app.use(cors());
 app.use(express.json());
 
 // MongoDB连接 - 使用MongoDB Atlas免费版
-const MONGODB_URI = process.env.MONGODB_URI || 'mongodb+srv://admin:password@cluster0.mongodb.net/shijian_ai?retryWrites=true&w=majority';
+const MONGODB_URI = process.env.MONGODB_URI || 'mongodb+srv://23558335_db_user:l1272351821Q@cluster0.6xvehqd.mongodb.net/shijian_ai?retryWrites=true&w=majority';
 
 mongoose.connect(MONGODB_URI)
   .then(() => console.log('MongoDB连接成功'))
